@@ -9,9 +9,9 @@
 
 ### Authentication
 
-* Able to login
-*  Able to logout
-*  Able to register
+* ~~Able to login~~
+*  ~~Able to logout~~
+*  ~~Able to register~~
 *  Able to reset your password in the case a user forgets their password
 
 ### Creation (Routines, Sessions, Workouts)
